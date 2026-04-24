@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dashboard</title>
+    <!--fontawesome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="../style/main.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-title">Students</div>
+    </nav>
+    <main>
+        <section class="menu">
+            <a class="menu-tab active" href="student.html">Students</a>
+            <a class="menu-tab" href="courses.html" style="display: none;">Courses</a>
+            <a class="menu-tab" href="lecturers.html" style="display: none;">Lecturers</a>
+            <a class="menu-tab" href="departments.html" style="display: none;">Departments</a>
+            <a class="menu-tab" href="programs.html" style="display: none;">Programs</a>
+            <a class="menu-tab" href="add-student.html">
+                <i class="fas fa-plus"></i> Add Student
+            </a>
+        </section>
+        <section class="page">
+            <div class="page_upper">
+                
+                <div class="card">
+                    <div class="card_header">Enrollment Info</div>
+                    <div class="card_value">
+                        <div>1600</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card_header">Payment Info</div>
+                    <div class="card_value">
+                        <div>50%</div>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="page_lower">
+
+                <table class="page_table">
+                    <thead>
+                        <tr>
+                            <th>NAT</th>
+                            <th>NAME</th>
+                            <th>STATUS</th>
+                            <th>YEAR</th>
+                            <th>ACTION</th>
+                        </tr>
+                    </thead>
+                    <tbody id="student-table-body"></tbody>
+                </table>
+                
+            </div>
+        </section>
+    </main>
+    
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-3fp5BGh+gkqfEV6E0lgp5g8DBZql7s3yCz8p+Ycw3+E=" crossorigin="anonymous"></script>
+    <script src="../scripts/main.js"></script>
+    <script src="../scripts/student.js"></script>
+</body>
+</html>

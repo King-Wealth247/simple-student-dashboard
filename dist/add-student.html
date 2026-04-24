@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/main.css">
+    <title>Add Student</title>
+</head>
+<body>
+    <h1>Add Student</h1>
+    <form id="add-student-form" class="add-student-form" action="#" method="post">
+        <label for="nat">NAT:</label><br>
+        <input type="text" id="nat" name="nat" placeholder="example: STUD56789"><br><br>
+
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="example: John Doe"><br><br>
+
+        <label for="status">Status:</label><br>
+        <select id="status" name="status">
+            <option value="paid">Paid</option>
+            <option value="partly_paid">Partly Paid</option>
+            <option value="unpaid">Unpaid</option>
+        </select><br><br>
+
+        <label for="year">Year:</label><br>
+        <input type="number" id="year" name="year" placeholder="example: 2023" min="2000" max="2026"><br><br>
+
+        <input type="submit" class="add-stud-submit-btn" value="Submit">
+        <input type="button" class="add-stud-cancel-btn" value="Cancel">
+    </form>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-3fp5BGh+gkqfEV6E0lgp5g8DBZql7s3yCz8p+Ycw3+E=" crossorigin="anonymous"></script>
+    <script src="../scripts/student.js"></script>
+</body>
+</html>
